@@ -4,6 +4,9 @@
     <title>เกมแรกของฉัน</title>
 </head>
 <body>
+    <canvas id="game" width="800" height="500"
+style="border:2px solid black;">
+</canvas>
     <h1>🎮 เกมแรกของฉัน</h1>
     <p>สวัสดี ยินดีต้อนรับสู่เกมของฉัน</p>
 
@@ -11,4 +14,24 @@
         เริ่มเกม
     </button>
 </body>
+    <script>
+
+const canvas=document.getElementById("game");
+const ctx=canvas.getContext("2d");
+
+let x=100;
+let y=100;
+
+function draw(){
+
+ctx.clearRect(0,0,800,500);
+
+ctx.fillStyle="blue";
+ctx.fillRect(x,y,40,40);
+
+}
+
+draw();
+
+</script>
 </html>
