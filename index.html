@@ -25,10 +25,12 @@ let y=100;
 function draw(){
 
 ctx.clearRect(0,0,800,500);
+const player = new Image();
+player.src = "istockphoto-1443562748-612x612.jpg";
+    function draw() {
+    ctx.clearRect(0,0,800,500);
 
-ctx.fillStyle="blue";
-ctx.fillRect(x,y,40,40);
-
+    ctx.drawImage(player, x, y, 80, 80);
 }
 
 draw();
